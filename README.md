@@ -1,6 +1,6 @@
-### Hossam Fahmy — Senior Frontend Engineer
+### Hossam Fahmy — Senior Software Engineer
 
-Senior Frontend Engineer at **VOIS (Vodafone Intelligent Solutions)** in Cairo, building Angular and React platforms for Vodafone's 28 markets. I make enterprise apps fast and maintainable, and I like it when the interface is a little surprising too.
+Senior Software Engineer at **VOIS (Vodafone Intelligent Solutions)** in Cairo, building Angular and React platforms for Vodafone's 28 markets. I make enterprise apps fast and maintainable, and I like it when the interface is a little surprising too.
 
 **[hossamfahmy.com](https://hossamfahmy.com)** · [LinkedIn](https://www.linkedin.com/in/hossamfahmi) · [CV (PDF)](https://hossamfahmy.com/Hossam-Fahmy-CV.pdf) · hossameldinfahmi@gmail.com
 
@@ -12,7 +12,7 @@ Senior Frontend Engineer at **VOIS (Vodafone Intelligent Solutions)** in Cairo, 
 - **99.9% availability** for 50K+ monthly users
 - Shared Angular & React component libraries that cut feature development time by **25%**
 - Enterprise Angular migration shipped **two weeks early with zero production defects**
-- 4× Vodafone Star · 2× Quarter Hero · HTML & CSS instructor at ITI
+- 4× Vodafone Star · 3× Quarter Hero · Eagle Recognition (AI Initiative 2026) · HTML & CSS instructor at ITI
 
 **Builds**
 
