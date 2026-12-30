@@ -12,7 +12,7 @@ Senior Software Engineer at **VOIS (Vodafone Intelligent Solutions)** in Cairo, 
 - **99.9% availability** for 50K+ monthly users
 - Shared Angular & React component libraries that cut feature development time by **25%**
 - Enterprise Angular migration shipped **two weeks early with zero production defects**
-- 4× Vodafone Star · 3× Quarter Hero · Eagle Recognition (AI Initiative 2026) · HTML & CSS instructor at ITI
+- 5× Vodafone Star · 3× Quarter Hero · Eagle Recognition (AI Initiative 2026) · HTML & CSS instructor at ITI
 
 **Builds**
 
